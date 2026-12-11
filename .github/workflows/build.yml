@@ -16,5 +16,5 @@ jobs:
       - name: Check Swift version
         run: swift --version
 
-      - name: Build Swift Package
-        run: swift build
+      - name: Build for iOS Simulator
+        run: xcodebuild -scheme Week1Basics -destination 'generic/platform=iOS Simulator' build
