@@ -17,4 +17,7 @@ jobs:
         run: swift --version
 
       - name: Build for iOS Simulator
-        run: xcodebuild -scheme Week1Basics -destination 'generic/platform=iOS Simulator' build
+        run: |
+          SCHEME=$(xcodebuild -list | awk '/Schemes:/{getline; gsub(/^[ \t]+/, ""); print; exit}')
+          echo "Detected scheme: $SCHEME"
+          xcodebuild -scheme "$SCHEME" -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
