@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,60:1E3A8A,100:2F7BFF&height=190&section=header&text=iOS%20Learning%20Portfolio&fontSize=42&fontColor=E6EDF7&fontAlignY=38&desc=SwiftUI%20Sandbox%20%C2%B7%20iOS%20%26%20iPadOS&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="iOS Learning Portfolio"/>
+
+</div>
+
 # iOS Learning Portfolio
 
 A SwiftUI Swift Package (`AppleProductTypes`) workspace for experimenting with iOS & iPadOS UI components, layouts, and Swift language features.
